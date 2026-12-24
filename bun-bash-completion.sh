@@ -116,7 +116,7 @@ _bun_completions()
         words=$options
         case $cmd2 in 
             upgrade) words="--canary" ;;
-            repl) words=$'--help\n-h\n--eval\n-e\n--print\n-p\n--preload\n-r\n--smol\n--config\n-c\n--cwd\n--env-file\n--no-env-file' ;;
+            repl) words=$'--help\n-h\n--eval\n-e\n--print\n-p' ;;
         esac
     elif [[ -z $cmd2 ]]; then
         words=$subcoms
