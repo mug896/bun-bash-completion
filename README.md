@@ -1,2 +1,3 @@
 # bun-bash-completion
-bun bash completion script
+
+This script dynamically generates completions by parsing the output of `bun --help`.
